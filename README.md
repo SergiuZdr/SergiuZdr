@@ -1,0 +1,14 @@
+## Hi, I'm Sergiu 👋
+
+Systems engineering graduate (Automation & Applied Informatics, Politehnica University of Timișoara). I build games and AI tools, mostly to find out how something works by having to make it work.
+
+**What I'm building**
+
+- **[dnd-ai](https://github.com/SergiuZdr/dnd-ai)** — a Dungeons & Dragons campaign run by an AI dungeon master, in the browser. TypeScript/Node. The dice, HP, gold and inventory are real code the DM narrates around but can never quietly rewrite, and a chronicle system summarizes old chapters so a campaign never has to end.
+- **[Scrapline](https://github.com/SergiuZdr/Scrapline)** — a 3D squad battler in Godot. The battle simulation is fully deterministic (integer math, seeded RNG, fixed iteration order) so a headless server can re-run any submitted PvP match and catch a dishonest client.
+- **[KingdomRebuilt](https://github.com/SergiuZdr/KingdomRebuilt)** — resource-management strategy game built from scratch in Godot. My bachelor's thesis.
+- **[etheria-companion](https://github.com/SergiuZdr/etheria-companion)** — roster tracker, draft assistant and build optimizer for a gacha RPG.
+
+**Working with** — C++, C#, Java, JavaScript/TypeScript, Python, GDScript, SQL · Godot, Node.js, Docker · Node-RED, Modbus, OPC UA on the automation side.
+
+**Reach me** — [LinkedIn](https://linkedin.com/in/zdragon-sergiu-1664b5250) · sergiuzdragon7@gmail.com
